@@ -1,0 +1,9 @@
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/service/impl/StandardOrderService.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/model/Order.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/service/OrderService.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/OrderServiceApplication.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/dto/OrderResponse.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/controller/OrderController.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/dto/OrderRequest.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/client/InventoryClient.java
+/Users/amir/Desktop/projects/assignment/order-service/src/main/java/com/koerber/order/repository/OrderRepository.java
