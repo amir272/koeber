@@ -5,7 +5,7 @@
     xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
     http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
 
-    <changeSet id="001-create-inventory-table" author="antigravity">
+    <changeSet id="001-create-inventory-table" author="makakmayum">
         <createTable tableName="inventory_batch">
             <column name="batch_id" type="BIGINT" autoIncrement="true">
                 <constraints primaryKey="true" nullable="false"/>
